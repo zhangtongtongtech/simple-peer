@@ -1,0 +1,38 @@
+# Defense-in-depth exclusions: NEVER commit manuscripts, figures, data, or secrets
+*.docx
+*.doc
+*.pdf
+*.xlsx
+*.pptx
+*.csv
+*.tsv
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.zip
+*.tar.gz
+
+# Working directories & logs
+tmp/
+scratch/
+*.log
+
+# Credentials & keys
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credential*
+*token*
+
+# OS / Office / Python clutter
+.DS_Store
+~$*
+.~*
+__pycache__/
+*.pyc
+*.pyo
+.venv/
